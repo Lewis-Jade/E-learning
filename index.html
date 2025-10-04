@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Mini E-Learning App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1 class="brand">LearnLab</h1>
+      <div class="header-controls">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
+        <button id="authBtn" class="primary">Login / Signup</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <aside class="sidebar">
+        <div class="search">
+          <input id="searchInput" placeholder="Search courses..." />
+        </div>
+        <ul id="courseList" class="course-list"></ul>
+      </aside>
+
+      <section class="content">
+        <div id="authPanel" class="auth-panel hidden">
+          <div class="auth-card">
+            <h2 id="authTitle">Login</h2>
+            <form id="authForm">
+              <input id="username" placeholder="Username" required />
+              <input id="password" type="password" placeholder="Password" required />
+              <div class="auth-actions">
+                <button type="submit" class="primary">Continue</button>
+                <button type="button" id="toggleAuthMode" class="link">Create account</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div id="courseDetail" class="course-detail">
+          <h2 id="courseTitle">Select a course</h2>
+          <p id="courseDesc" class="muted">Pick a course from the left to see details.</p>
+          <div class="course-actions">
+            <button id="markComplete" class="primary hidden">Mark complete</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">Built with ❤️ — Mini E-Learning App</footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
